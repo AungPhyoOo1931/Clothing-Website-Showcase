@@ -1,0 +1,1 @@
+.list-bar[data-v-386bbc2c]{border-bottom:1px solid var(--line);align-items:center;gap:10px;margin-bottom:22px;padding-bottom:16px;display:flex}.pgrid[data-v-386bbc2c]{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(26px,3.2vw,42px) clamp(14px,2vw,26px);display:grid}@media (width<=900px){.pgrid[data-v-386bbc2c]{grid-template-columns:repeat(2,minmax(0,1fr))}}
